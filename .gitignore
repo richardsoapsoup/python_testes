@@ -1,0 +1,19 @@
+### Python ###
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+
+
+.idea/
+.vscode/
+*.swp
+*.iml
+.classpath
+.project
+.settings/
+
